@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила проживания - Рыболовная база «Трофей»</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ffb347, #ffcc33);
+            color: #3e2723;
+            line-height: 1.6;
+            padding: 15px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff3e0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            border: 2px solid #e65100;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #e65100, #ef6c00);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        
+        .base-name {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .info-section {
+            padding: 20px;
+        }
+        
+        h2 {
+            color: #bf360c;
+            margin: 20px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e65100;
+            display: flex;
+            align-items: center;
+        }
+        
+        h2 i {
+            margin-right: 10px;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+        
+        @media (min-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        
+        .info-card {
+            background: #ffcc80;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #e65100;
+            text-align: center;
+        }
+        
+        .info-card h3 {
+            color: #bf360c;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .info-card h3 i {
+            margin-right: 8px;
+        }
+        
+        .time-slot {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #5d4037;
+            padding: 10px;
+            background: #ffb74d;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 10px;
+            background: #ffb74d;
+            border-radius: 8px;
+            justify-content: center;
+        }
+        
+        .contact-item i {
+            margin-right: 10px;
+            color: #bf360c;
+            width: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .contact-info {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        
+        .important-note {
+            background: #ff9800;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #e65100;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .important-note i {
+            color: #bf360c;
+            margin-right: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #e65100;
+            color: white;
+        }
+        
+        .rules-list {
+            list-style: none;
+            margin: 15px 0;
+        }
+        
+        .rules-list li {
+            padding: 10px;
+            margin-bottom: 10px;
+            background: #ffb74d;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .rules-list i {
+            margin-right: 10px;
+            color: #e65100;
+        }
+        
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+        
+        @media (min-width: 600px) {
+            .contacts-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="base-name">Рыболовная база «Трофей»</h1>
+            <p>Правила проживания и полезная информация</p>
+        </header>
+
+        <div class="info-section">
+            <div class="important-note">
+                <i class="fas fa-gas-pump"></i> Расчет за бензин производится с егерем ежедневно по факту расхода.
+            </div>
+
+            <h2><i class="fas fa-utensils"></i> Питание</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><i class="fas fa-sun"></i> Завтрак</h3>
+                    <div class="time-slot">7:00-9:00</div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-sun"></i> Обед</h3>
+                    <div class="time-slot">13:00-15:00</div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-moon"></i> Ужин</h3>
+                    <div class="time-slot">19:00-22:00</div>
+                </div>
+            </div>
+
+            <h2><i class="fas fa-phone-alt"></i> Контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span class="contact-info">8 (918) 955-99-95</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span class="contact-info">8 (902) 112-00-30</span>
+                </div>
+            </div>
+
+            <h2><i class="fas fa-info-circle"></i> Правила проживания</h2>
+            <ul class="rules-list">
+                <li><i class="fas fa-ban"></i> Заселение после 14:00, выселение до 12:00</li>
+                <li><i class="fas fa-swimming-pool"></i> Соблюдайте чистоту на территории и в воде</li>
+                <li><i class="fas fa-tree"></i> Бережное отношение к природе</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>© 2023 Рыболовная база «Трофей». Все права защищены.</p>
+            <p>Желаем вам отличного клева и незабываемого отдыха!</p>
+        </footer>
+    </div>
+</body>
+</html>
